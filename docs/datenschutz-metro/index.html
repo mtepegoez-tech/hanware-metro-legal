@@ -44,12 +44,21 @@
     }
     .addr { white-space: pre-line; }
     code { font-size: 0.92em; }
+    .city-grid {
+      columns: 2;
+      column-gap: 1.5rem;
+      margin: 0.5rem 0 1rem;
+      padding-left: 1.2rem;
+    }
+    @media (max-width: 36rem) {
+      .city-grid { columns: 1; }
+    }
   </style>
 </head>
 <body>
   <h1>Datenschutzerklärung — TP Metro Apps</h1>
   <p class="meta">
-    Stand: 20. Oktober 2026<br />
+    Stand: 1. November 2026<br />
     Gilt für alle Metro-/Touchplan-Apps von Hanware (alle Städte, Netze, Plattformen und Store-Varianten).
   </p>
 
@@ -78,19 +87,52 @@
   <h2 id="geltung">1. Geltungsbereich</h2>
   <p>
     Diese Erklärung gilt ausschließlich für die mobile Produktfamilie <strong>TP Metro</strong>
-    (auch unter Bezeichnungen wie Touchplan / Touch-Fahrplan veröffentlicht), insbesondere:
+    (auch unter Bezeichnungen wie Touchplan / Touch-Fahrplan veröffentlicht).
+    Es handelt sich um <strong>einen gemeinsamen Datenschutztext für alle Stadtvarianten</strong>
+    dieser Produktfamilie, soweit sie von Hanware herausgegeben werden und auf diese URL verweisen.
   </p>
-  <ul>
-    <li>TP Metro Istanbul und weitere Stadt- oder Netzvarianten (z.&nbsp;B. Ankara), soweit von Hanware herausgegeben</li>
-    <li>Ausgaben derselben Produktfamilie auf den unterstützten Plattformen</li>
-    <li>Aktuelle und künftige Builds, solange sie unter Hanware erscheinen und auf diese Seite verweisen</li>
+  <p>Abgedeckte Stadt- bzw. Netz-Apps (App Store / Play Store / künftige Builds):</p>
+  <ul class="city-grid">
+    <li>Barcelona</li>
+    <li>Berlin</li>
+    <li>Hamburg</li>
+    <li>Istanbul</li>
+    <li>Izmir</li>
+    <li>London</li>
+    <li>Madrid</li>
+    <li>Milan</li>
+    <li>Moscow</li>
+    <li>Munich</li>
+    <li>Paris</li>
+    <li>Rome</li>
+    <li>St.&nbsp;Petersburg</li>
+    <li>Vienna</li>
   </ul>
   <p>
-    Typische Paketkennungen (Auszug, können ergänzt werden):
-    <code>com.hanware.tpMetroIstanbul</code>,
-    <code>com.hanware.tp_metro_istanbul</code>,
-    <code>com.hanware.touchplan</code>.
+    Zusätzlich: Ausgaben derselben Produktfamilie auf den unterstützten Plattformen
+    sowie aktuelle und künftige Builds, solange sie unter Hanware erscheinen und auf diese Seite verweisen.
   </p>
+  <p>
+    Typische Paketkennungen (Auszug; Android- und iOS-Varianten sowie ältere Touchplan-IDs können
+    ergänzt werden):
+  </p>
+  <ul>
+    <li><code>com.hanware.tpMetroBarcelona</code></li>
+    <li><code>com.hanware.tpMetroBerlin</code></li>
+    <li><code>com.hanware.tpMetroHamburg</code></li>
+    <li><code>com.hanware.tpMetroIstanbul</code> / <code>com.hanware.touchplan</code></li>
+    <li><code>com.hanware.tpMetroIzmir</code></li>
+    <li><code>com.hanware.tpMetroLondon</code></li>
+    <li><code>com.hanware.tpMetroMadrid</code></li>
+    <li><code>com.hanware.tpMetroMilan</code></li>
+    <li><code>com.hanware.tpMetroMoscow</code></li>
+    <li><code>com.hanware.tpMetroMunich</code></li>
+    <li><code>com.hanware.tpMetroParis</code></li>
+    <li><code>com.hanware.tpMetroRome</code> / <code>com.hanware.tpMetroRome2</code></li>
+    <li><code>com.hanware.tpMetroPetersburg</code></li>
+    <li><code>com.hanware.tpMetroWien</code></li>
+  </ul>
+
   <h2 id="verantwortlicher">2. Verantwortlicher</h2>
   <p class="addr">Hanware
 E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">hanware@teksystem.de</a></p>
@@ -118,7 +160,8 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
   <p>
     Für Linien-, Stations- und Fahrplaninformationen können die Apps öffentliche Schnittstellen
     und Kartenquellen der jeweiligen Verkehrsbetreiber bzw. Stadt aufrufen
-    (Beispiele: İBB / Metro Istanbul, Ankaray / Ankara Metro und vergleichbare Anbieter).
+    (Beispiele je nach Stadtvariante: İBB / Metro Istanbul, BVG/VBB Berlin, MVG München,
+    Wiener Linien, TMB Barcelona, Metro Madrid und vergleichbare Anbieter).
     Dabei entstehen übliche technische Verbindungsdaten (z.&nbsp;B. IP-Adresse, Zeitpunkt, User-Agent)
     beim jeweiligen Betreiber — nicht Ihr Standort und keine Kontodaten bei Hanware.
   </p>
@@ -171,12 +214,15 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
 
   <h2 id="en">English summary</h2>
   <p>
-    This privacy notice covers only the <strong>TP Metro</strong> app family by
+    This privacy notice covers the entire <strong>TP Metro</strong> app family by
     <strong>Hanware</strong>
-    (<a href="mailto:hanware@teksystem.de?subject=Privacy%20TP%20Metro">hanware@teksystem.de</a>),
-    including Istanbul and other city/network variants on supported platforms
-    (package IDs such as <code>com.hanware.tpMetroIstanbul</code>,
-    <code>com.hanware.tp_metro_istanbul</code>, <code>com.hanware.touchplan</code>).
+    (<a href="mailto:hanware@teksystem.de?subject=Privacy%20TP%20Metro">hanware@teksystem.de</a>)
+    — one shared notice for all city variants on supported platforms:
+    Barcelona, Berlin, Hamburg, Istanbul, Izmir, London, Madrid, Milan, Moscow, Munich,
+    Paris, Rome, St.&nbsp;Petersburg, and Vienna
+    (package IDs such as <code>com.hanware.tpMetroBerlin</code>,
+    <code>com.hanware.tpMetroIstanbul</code>, <code>com.hanware.touchplan</code>, and the other
+    <code>com.hanware.tpMetro*</code> city apps listed above).
   </p>
   <p>
     No accounts, no ads. Settings, optional location (on-device nearest station only),
@@ -185,7 +231,7 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
     Update/rating features use the store you installed from. Some app versions may
     use Firebase Analytics/Crashlytics; builds without those SDKs do not send
     analytics or crash reports to third parties.
-    Not directed at children under 13. Last updated: 20 October 2026.
+    Not directed at children under 13. Last updated: 1 November 2026.
   </p>
 </body>
 </html>
