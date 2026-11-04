@@ -58,7 +58,7 @@
 <body>
   <h1>Datenschutzerklärung — TP Metro Apps</h1>
   <p class="meta">
-    Stand: 1. November 2026<br />
+    Stand: 4. November 2026<br />
     Gilt für alle Metro-/Touchplan-Apps von Hanware (alle Städte, Netze, Plattformen und Store-Varianten).
   </p>
 
@@ -66,7 +66,7 @@
     <strong>Kurz:</strong> Die Apps haben kein Nutzerkonto und keine Werbung.
     Einstellungen und optionale Inhalte bleiben auf dem Gerät. Fahrplandaten holen wir
     bei öffentlichen Verkehrsbetreibern. Manche App-Versionen nutzen zusätzlich
-    Diagnose-/Nutzungsdienste; Versionen ohne diese Dienste erheben sie nicht.
+    Diagnose-/Nutzungsdienste (Firebase); Versionen ohne diese Dienste erheben sie nicht.
   </p>
 
   <nav class="toc" aria-label="Inhalt">
@@ -151,8 +151,8 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
   <h2 id="geraet">4. Daten auf dem Gerät</h2>
   <ul>
     <li><strong>Einstellungen:</strong> Sprache, Theme, Kachel-Anordnung und ähnliche Präferenzen werden lokal gespeichert (auch im sicheren Gerätespeicher, soweit vom System vorgesehen).</li>
-    <li><strong>Standort (optional):</strong> Nur wenn Sie „Mein Standort“ / eine vergleichbare Funktion nutzen, ermittelt die App die Position auf dem Gerät, um eine nahe Station vorzuschlagen. Der Standort wird nicht an Hanware gesendet.</li>
-    <li><strong>Fotos (optional):</strong> Nur wenn Sie eigene Bilder für Kacheln wählen. Die App speichert Verweise auf Medien in Ihrer Mediathek; es findet kein Upload an Hanware statt.</li>
+    <li><strong>Standort (optional):</strong> Nur wenn Sie „Mein Standort“ / eine vergleichbare Funktion nutzen, ermittelt die App die Position auf dem Gerät, um eine nahe Station vorzuschlagen. Der Standort wird nicht an Hanware und nicht an Firebase gesendet.</li>
+    <li><strong>Fotos (optional):</strong> Nur wenn Sie eigene Bilder für Kacheln wählen. Die App speichert Verweise auf Medien in Ihrer Mediathek; es findet kein Upload an Hanware oder Firebase statt.</li>
     <li><strong>Kein Konto:</strong> Es gibt keine Registrierung und keine Profilserver von Hanware für diese Apps.</li>
   </ul>
 
@@ -173,8 +173,9 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
   <h2 id="store">6. App-Stores und Bewertungen</h2>
   <p>
     Funktionen wie „Update prüfen“, „Bewerten“ oder Teilen der Store-Seite nutzen die
-    Mechanismen des Stores, über den Sie die App bezogen haben. Die dortige Verarbeitung
-    richtet sich nach den Datenschutzbestimmungen des jeweiligen Store-Betreibers.
+    Mechanismen des Stores, über den Sie die App bezogen haben
+    (Google Play bzw. Apple App Store). Die dortige Verarbeitung richtet sich nach den
+    Datenschutzbestimmungen des jeweiligen Store-Betreibers.
     Hanware erhält darüber keine zusätzlichen personenbezogenen Nutzungsprofile aus der App heraus.
   </p>
 
@@ -187,19 +188,38 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
   <h3>7.2 Versionen mit Diagnose-SDKs</h3>
   <p>
     Sofern eine App-Version Firebase Analytics und/oder Crashlytics einbindet, können
-    pseudonyme Nutzungsereignisse (z.&nbsp;B. Tab-Wechsel, Routenplanung ohne Klarnamen)
-    und Absturzberichte (Geräte-/App-Kennungen, technische Stacktraces, IP-Adresse
-    beim Transport) an Google Ireland Ltd. / Google LLC verarbeitet werden.
-    Hanware sieht Auswertungen in der zugehörigen Konsole. Zweck: Stabilität und
+    pseudonyme Nutzungsereignisse (z.&nbsp;B. App-Start, Tab-Wechsel, Routenplanung ohne Klarnamen)
+    und Absturzberichte (Geräte-/App-/Installations-Kennungen, technische Stacktraces,
+    Leistungsdaten, IP-Adresse beim Transport) an Google Ireland Ltd. / Google LLC verarbeitet werden.
+    Hanware sieht Auswertungen in der zugehörigen Firebase-Konsole. Zweck: Stabilität und
     Produktverbesserung (Art. 6 Abs. 1 lit. f DSGVO). Details:
     <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>
     und die Firebase-Hinweise unter
     <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.
   </p>
   <p>
-    Ob Ihre installierte Version solche Dienste nutzt, erkennen Sie an den
-    Systemberechtigungen / dem Impressum-Hinweis in der App sowie an dieser Erklärung
-    in der zum Release gehörigen Fassung. Entfernen wir die SDKs, gilt Abschnitt 7.1.
+    <strong>Aktuell mit Firebase Analytics und Crashlytics:</strong>
+  </p>
+  <ul>
+    <li>
+      iOS: <strong>Istanbul Metro Map TP</strong>
+      (<code>com.hanware.tpMetroIstanbul</code>, App Store)
+    </li>
+    <li>
+      Android: <strong>TP Metro Istanbul / Touchplan</strong>
+      (<code>com.hanware.touchplan</code>, Google Play), soweit Firebase dort eingebunden ist
+    </li>
+  </ul>
+  <p>
+    Es findet <strong>kein werbliches Cross-App-Tracking</strong> statt und keine
+    App-Tracking-Transparency-Abfrage für Werbung. Werbe-IDs / IDFA werden nicht für
+    Personalisierung oder Ads genutzt (Consent für Werbespeicher bleibt deaktiviert).
+    Standort und Fotos werden nicht an Firebase übermittelt.
+  </p>
+  <p>
+    Ob andere Stadt-/Plattform-Builds solche Dienste nutzen, erkennen Sie an den
+    Systemberechtigungen und an dieser Erklärung in der zum Release gehörigen Fassung.
+    Entfernen wir die SDKs, gilt Abschnitt 7.1.
   </p>
 
   <h2 id="rechte">8. Rechte, Speicherdauer, Kinder, Änderungen</h2>
@@ -226,12 +246,18 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
   </p>
   <p>
     No accounts, no ads. Settings, optional location (on-device nearest station only),
-    and optional tile photos stay on your device. Live network data may be requested
-    from public transit operators (technical request data such as IP goes to them).
-    Update/rating features use the store you installed from. Some app versions may
-    use Firebase Analytics/Crashlytics; builds without those SDKs do not send
-    analytics or crash reports to third parties.
-    Not directed at children under 13. Last updated: 1 November 2026.
+    and optional tile photos stay on your device and are not sent to Firebase.
+    Live network data may be requested from public transit operators (technical request
+    data such as IP goes to them). Update/rating features use the store you installed from.
+  </p>
+  <p>
+    <strong>Istanbul Metro Map TP</strong> on iOS (<code>com.hanware.tpMetroIstanbul</code>)
+    and the Android Touchplan build (<code>com.hanware.touchplan</code>), where Firebase is
+    enabled, use Firebase Analytics and Crashlytics for stability and product improvement
+    (pseudonymous usage events, crash/performance data, install/device identifiers; no
+    advertising ID personalization, no ATT ad tracking). Other city builds without those
+    SDKs do not send analytics or crash reports to third parties.
+    Not directed at children under 13. Last updated: 4 November 2026.
   </p>
 </body>
 </html>
