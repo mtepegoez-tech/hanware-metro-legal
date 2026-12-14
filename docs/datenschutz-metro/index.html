@@ -58,7 +58,7 @@
 <body>
   <h1>Datenschutzerklärung — TP Metro Apps</h1>
   <p class="meta">
-    Stand: 4. November 2026<br />
+    Stand: 14. Dezember 2026<br />
     Gilt für alle Metro-/Touchplan-Apps von Hanware (alle Städte, Netze, Plattformen und Store-Varianten).
   </p>
 
@@ -144,7 +144,7 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
   <h2 id="zwecke">3. Zwecke und Rechtsgrundlagen</h2>
   <p>Wir verarbeiten personenbezogene Daten nur, soweit erforderlich:</p>
   <ul>
-    <li><strong>Art. 6 Abs. 1 lit. a DSGVO</strong> — Einwilligung für optionale Standort- und Foto-Funktionen, soweit das Betriebssystem eine ausdrückliche Freigabe verlangt (widerrufbar in den Systemeinstellungen).</li>
+    <li><strong>Art. 6 Abs. 1 lit. a DSGVO</strong> — Einwilligung für optionale Standort-, Foto- und Spracheingabe-Funktionen (Mikrofon, Spracherkennung), soweit das Betriebssystem eine ausdrückliche Freigabe verlangt (widerrufbar in den Systemeinstellungen).</li>
     <li><strong>Art. 6 Abs. 1 lit. f DSGVO</strong> — berechtigtes Interesse an der Bereitstellung und dem stabilen, sicheren Betrieb der App (Fahrplan, Routen, lokale Einstellungen) sowie — nur wo Diagnose-SDKs eingebunden sind — an der Verbesserung anhand pseudonymer Nutzungs- und Absturzdaten; Ihre Interessen werden abgewogen.</li>
   </ul>
 
@@ -153,6 +153,7 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
     <li><strong>Einstellungen:</strong> Sprache, Theme, Kachel-Anordnung und ähnliche Präferenzen werden lokal gespeichert (auch im sicheren Gerätespeicher, soweit vom System vorgesehen).</li>
     <li><strong>Standort (optional):</strong> Nur wenn Sie „Mein Standort“ / eine vergleichbare Funktion nutzen, ermittelt die App die Position auf dem Gerät, um eine nahe Station vorzuschlagen. Der Standort wird nicht an Hanware und nicht an Firebase gesendet.</li>
     <li><strong>Fotos (optional):</strong> Nur wenn Sie eigene Bilder für Kacheln wählen. Die App speichert Verweise auf Medien in Ihrer Mediathek; es findet kein Upload an Hanware oder Firebase statt.</li>
+    <li><strong>Spracheingabe (optional, derzeit TP Metro Istanbul):</strong> Nur wenn Sie das Mikrofon-Symbol tippen, nimmt die App kurz Ihre Sprache auf, um Start- und Zielstation zu erkennen. Die Erkennung übernimmt der Sprachdienst des Betriebssystems: unter Android der Spracheingabedienst des Geräts (in der Regel von Google), unter iOS die Spracherkennung von Apple. Je nach Gerät geschieht das auf dem Gerät oder über Server des jeweiligen Anbieters; dafür gelten die Datenschutzbestimmungen von Google bzw. Apple. Hanware erhält weder Audio noch den erkannten Text; beides wird von der App nicht gespeichert und nicht an Firebase gesendet. Das Vorlesen der Fragen und der Verbindung erfolgt mit der Sprachausgabe des Geräts und lässt sich in den App-Einstellungen abschalten.</li>
     <li><strong>Kein Konto:</strong> Es gibt keine Registrierung und keine Profilserver von Hanware für diese Apps.</li>
   </ul>
 
@@ -214,7 +215,9 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
     Es findet <strong>kein werbliches Cross-App-Tracking</strong> statt und keine
     App-Tracking-Transparency-Abfrage für Werbung. Werbe-IDs / IDFA werden nicht für
     Personalisierung oder Ads genutzt (Consent für Werbespeicher bleibt deaktiviert).
-    Standort und Fotos werden nicht an Firebase übermittelt.
+    Standort, Fotos, Sprachaufnahmen und erkannte Texte werden nicht an Firebase übermittelt;
+    bei der Spracheingabe wird höchstens das Ergebnis als Kategorie gezählt
+    (z.&nbsp;B. „Route gefunden“ oder „nicht verstanden“).
   </p>
   <p>
     Ob andere Stadt-/Plattform-Builds solche Dienste nutzen, erkennen Sie an den
@@ -247,6 +250,11 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
   <p>
     No accounts, no ads. Settings, optional location (on-device nearest station only),
     and optional tile photos stay on your device and are not sent to Firebase.
+    Optional voice input (currently TP Metro Istanbul) uses the device's speech
+    recognition service (Google on Android, Apple on iOS; on-device or on the
+    provider's servers depending on the device). Hanware receives neither audio nor
+    recognized text; reading results aloud uses the device's text-to-speech and can be
+    switched off in the app settings.
     Live network data may be requested from public transit operators (technical request
     data such as IP goes to them). Update/rating features use the store you installed from.
   </p>
@@ -257,7 +265,7 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
     (pseudonymous usage events, crash/performance data, install/device identifiers; no
     advertising ID personalization, no ATT ad tracking). Other city builds without those
     SDKs do not send analytics or crash reports to third parties.
-    Not directed at children under 13. Last updated: 4 November 2026.
+    Not directed at children under 13. Last updated: 14 December 2026.
   </p>
 </body>
 </html>
