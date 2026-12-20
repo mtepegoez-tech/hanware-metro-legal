@@ -58,15 +58,16 @@
 <body>
   <h1>Datenschutzerklärung — TP Metro Apps</h1>
   <p class="meta">
-    Stand: 14. Dezember 2026<br />
+    Stand: 20. Dezember 2026<br />
     Gilt für alle Metro-/Touchplan-Apps von Hanware (alle Städte, Netze, Plattformen und Store-Varianten).
   </p>
 
   <p class="lead">
-    <strong>Kurz:</strong> Die Apps haben kein Nutzerkonto und keine Werbung.
+    <strong>Kurz:</strong> Die Apps haben kein Nutzerkonto und zeigen keine Werbung.
     Einstellungen und optionale Inhalte bleiben auf dem Gerät. Fahrplandaten holen wir
     bei öffentlichen Verkehrsbetreibern. Manche App-Versionen nutzen zusätzlich
-    Diagnose-/Nutzungsdienste (Firebase); Versionen ohne diese Dienste erheben sie nicht.
+    Diagnose-/Nutzungsdienste (Firebase), auch um die Wirkung unserer eigenen Anzeigen bei Google zu messen;
+    Versionen ohne diese Dienste erheben diese Daten nicht.
   </p>
 
   <nav class="toc" aria-label="Inhalt">
@@ -145,13 +146,13 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
   <p>Wir verarbeiten personenbezogene Daten nur, soweit erforderlich:</p>
   <ul>
     <li><strong>Art. 6 Abs. 1 lit. a DSGVO</strong> — Einwilligung für optionale Standort-, Foto- und Spracheingabe-Funktionen (Mikrofon, Spracherkennung), soweit das Betriebssystem eine ausdrückliche Freigabe verlangt (widerrufbar in den Systemeinstellungen).</li>
-    <li><strong>Art. 6 Abs. 1 lit. f DSGVO</strong> — berechtigtes Interesse an der Bereitstellung und dem stabilen, sicheren Betrieb der App (Fahrplan, Routen, lokale Einstellungen) sowie — nur wo Diagnose-SDKs eingebunden sind — an der Verbesserung anhand pseudonymer Nutzungs- und Absturzdaten; Ihre Interessen werden abgewogen.</li>
+    <li><strong>Art. 6 Abs. 1 lit. f DSGVO</strong> — berechtigtes Interesse an der Bereitstellung und dem stabilen, sicheren Betrieb der App (Fahrplan, Routen, lokale Einstellungen) sowie — nur wo Diagnose-SDKs eingebunden sind — an der Verbesserung anhand pseudonymer Nutzungs- und Absturzdaten und an der Messung der Wirkung unserer eigenen Anzeigen (Abschnitt 7.3); Ihre Interessen werden abgewogen.</li>
   </ul>
 
   <h2 id="geraet">4. Daten auf dem Gerät</h2>
   <ul>
     <li><strong>Einstellungen:</strong> Sprache, Theme, Kachel-Anordnung und ähnliche Präferenzen werden lokal gespeichert (auch im sicheren Gerätespeicher, soweit vom System vorgesehen).</li>
-    <li><strong>Standort (optional):</strong> Nur wenn Sie „Mein Standort“ / eine vergleichbare Funktion nutzen, ermittelt die App die Position auf dem Gerät, um eine nahe Station vorzuschlagen. Der Standort wird nicht an Hanware und nicht an Firebase gesendet.</li>
+    <li><strong>Standort (optional):</strong> Nur wenn Sie „Mein Standort“ / eine vergleichbare Funktion nutzen, ermittelt die App die Position auf dem Gerät, um eine nahe Station vorzuschlagen. Dieser Standort wird nicht an Hanware und nicht an Firebase gesendet. Zur ungefähren Region aus der IP-Adresse siehe Abschnitt 7.2.</li>
     <li><strong>Fotos (optional):</strong> Nur wenn Sie eigene Bilder für Kacheln wählen. Die App speichert Verweise auf Medien in Ihrer Mediathek; es findet kein Upload an Hanware oder Firebase statt.</li>
     <li><strong>Spracheingabe (optional, derzeit TP Metro Istanbul):</strong> Nur wenn Sie das Mikrofon-Symbol tippen, nimmt die App kurz Ihre Sprache auf, um Start- und Zielstation zu erkennen. Die Erkennung übernimmt der Sprachdienst des Betriebssystems: unter Android der Spracheingabedienst des Geräts (in der Regel von Google), unter iOS die Spracherkennung von Apple. Je nach Gerät geschieht das auf dem Gerät oder über Server des jeweiligen Anbieters; dafür gelten die Datenschutzbestimmungen von Google bzw. Apple. Hanware erhält weder Audio noch den erkannten Text; beides wird von der App nicht gespeichert und nicht an Firebase gesendet. Das Vorlesen der Fragen und der Verbindung erfolgt mit der Sprachausgabe des Geräts und lässt sich in den App-Einstellungen abschalten.</li>
     <li><strong>Kein Konto:</strong> Es gibt keine Registrierung und keine Profilserver von Hanware für diese Apps.</li>
@@ -189,9 +190,12 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
   <h3>7.2 Versionen mit Diagnose-SDKs</h3>
   <p>
     Sofern eine App-Version Firebase Analytics und/oder Crashlytics einbindet, können
-    pseudonyme Nutzungsereignisse (z.&nbsp;B. App-Start, Tab-Wechsel, Routenplanung ohne Klarnamen)
+    pseudonyme Nutzungsereignisse (z.&nbsp;B. App-Start, Tab-Wechsel, geplante Route mit Start- und Zielstation, ohne Klarnamen)
     und Absturzberichte (Geräte-/App-/Installations-Kennungen, technische Stacktraces,
     Leistungsdaten, IP-Adresse beim Transport) an Google Ireland Ltd. / Google LLC verarbeitet werden.
+    Aus der IP-Adresse leitet Google Analytics den ungefähren Standort ab (z.&nbsp;B. Land oder Stadt).
+    Über Firebase Remote Config ruft die App außerdem Einstellungen ab (z.&nbsp;B. Hinweistexte);
+    dabei wird eine Installations-Kennung verwendet.
     Hanware sieht Auswertungen in der zugehörigen Firebase-Konsole. Zweck: Stabilität und
     Produktverbesserung (Art. 6 Abs. 1 lit. f DSGVO). Details:
     <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>
@@ -213,9 +217,10 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
   </ul>
   <p>
     Es findet <strong>kein werbliches Cross-App-Tracking</strong> statt und keine
-    App-Tracking-Transparency-Abfrage für Werbung. Werbe-IDs / IDFA werden nicht für
-    Personalisierung oder Ads genutzt (Consent für Werbespeicher bleibt deaktiviert).
-    Standort, Fotos, Sprachaufnahmen und erkannte Texte werden nicht an Firebase übermittelt;
+    App-Tracking-Transparency-Abfrage für Werbung. Werbe-IDs (Android-Werbe-ID, IDFA) werden
+    nicht verwendet; die Einwilligungssignale für Werbespeicher, Werbe-Nutzerdaten und
+    personalisierte Werbung sind in der App auf „abgelehnt“ gesetzt.
+    Der auf dem Gerät ermittelte Standort, Fotos, Sprachaufnahmen und erkannte Texte werden nicht an Firebase übermittelt;
     bei der Spracheingabe wird höchstens das Ergebnis als Kategorie gezählt
     (z.&nbsp;B. „Route gefunden“ oder „nicht verstanden“).
   </p>
@@ -223,6 +228,22 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
     Ob andere Stadt-/Plattform-Builds solche Dienste nutzen, erkennen Sie an den
     Systemberechtigungen und an dieser Erklärung in der zum Release gehörigen Fassung.
     Entfernen wir die SDKs, gilt Abschnitt 7.1.
+  </p>
+  <h3>7.3 Messung unserer Anzeigen bei Google Ads</h3>
+  <p>
+    Die Apps zeigen keine Werbung. Wir bewerben sie aber teilweise selbst mit Anzeigen bei Google Ads.
+    Um zu erkennen, ob diese Anzeigen wirken, ist Google Analytics in den unter 7.2 genannten Apps
+    mit unserem Google-Ads-Konto verknüpft. Dabei können einzelne Nutzungsereignisse
+    (z.&nbsp;B. erster Start der App oder eine geplante Route) als Erfolg einer Anzeige
+    („Conversion“) gezählt und zur Steuerung unserer Anzeigen verwendet werden.
+  </p>
+  <p>
+    Hanware sieht in Google Ads nur zusammengefasste Zahlen, keine einzelnen Personen.
+    Der auf dem Gerät ermittelte Standort, Fotos und Spracheingaben werden dafür nicht verwendet.
+    Wir nutzen die Daten nicht für personalisierte Werbung und verkaufen sie nicht.
+    Empfänger ist Google Ireland Ltd. / Google LLC.
+    Rechtsgrundlage ist unser berechtigtes Interesse, den Erfolg unserer Anzeigen zu messen
+    (Art. 6 Abs. 1 lit. f DSGVO). Sie können dieser Verarbeitung widersprechen (siehe Abschnitt 8).
   </p>
 
   <h2 id="rechte">8. Rechte, Speicherdauer, Kinder, Änderungen</h2>
@@ -248,7 +269,7 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
     <code>com.hanware.tpMetro*</code> city apps listed above).
   </p>
   <p>
-    No accounts, no ads. Settings, optional location (on-device nearest station only),
+    No accounts, no ads shown in the apps. Settings, optional location (on-device nearest station only),
     and optional tile photos stay on your device and are not sent to Firebase.
     Optional voice input (currently TP Metro Istanbul) uses the device's speech
     recognition service (Google on Android, Apple on iOS; on-device or on the
@@ -263,9 +284,14 @@ E-Mail: <a href="mailto:hanware@teksystem.de?subject=Datenschutz%20TP%20Metro">h
     and the Android Touchplan build (<code>com.hanware.touchplan</code>), where Firebase is
     enabled, use Firebase Analytics and Crashlytics for stability and product improvement
     (pseudonymous usage events, crash/performance data, install/device identifiers; no
-    advertising ID personalization, no ATT ad tracking). Other city builds without those
+    advertising ID, no personalized ads, no ATT ad tracking). Google Analytics derives an
+    approximate location (such as country or city) from the IP address.
+    The apps show no ads, but we advertise some of them through Google Ads. To measure whether
+    our ads work, Google Analytics is linked to our Google Ads account, and individual usage events
+    (such as first app start or a planned route) may be counted as conversions and used to
+    manage our ads. We only see aggregated figures and do not sell this data. Other city builds without those
     SDKs do not send analytics or crash reports to third parties.
-    Not directed at children under 13. Last updated: 14 December 2026.
+    Not directed at children under 13. Last updated: 20 December 2026.
   </p>
 </body>
 </html>
